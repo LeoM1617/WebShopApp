@@ -1,7 +1,6 @@
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using WebShopApp.Infrastructure.Data;
-using WebShopApp.Data;
 
 namespace WebShopApp
 {

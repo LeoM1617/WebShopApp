@@ -102,6 +102,7 @@ namespace WebShopApp.Areas.Identity.Pages.Account
                 if (result.Succeeded)
                 {
                     // await _userManager.AddToRoleAsync(user, "Client");
+                    _userManager.AddToRoleAsync(user, "Client").Wait();
                     await _signInManager.SignInAsync(user, isPersistent: false);
 
                     return LocalRedirect(returnUrl);
